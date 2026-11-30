@@ -19,7 +19,7 @@ const HeroArea = () => {
   const [warningMessage, setWarningMessage] = useState("");
 
   const availableDates = [
-    // December 2026 - Tuesday, Thursday, Saturday
+
     "2026-12-01",
     "2026-12-03",
     "2026-12-05",
@@ -38,9 +38,6 @@ const HeroArea = () => {
 
   const bookedDates = [
 
-    "2026-11-30",
-
-    // December 2026 - Monday, Wednesday, Friday
     "2026-12-02",
     "2026-12-04",
     "2026-12-07",
@@ -57,11 +54,7 @@ const HeroArea = () => {
   ];
 
   const unavailableDates = [
-    // November 2026 - Sundays
 
-    "2026-11-29",
-
-    // December 2026 - Sundays
     "2026-12-06",
     "2026-12-13",
     "2026-12-20",
