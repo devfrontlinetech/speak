@@ -18,8 +18,7 @@ const HeroArea = () => {
   const [showWarningModal, setShowWarningModal] = useState(false);
   const [warningMessage, setWarningMessage] = useState("");
 
-   const availableDates = [
-  
+  const availableDates = [
     "2026-12-03",
     "2026-12-05",
     "2026-12-08",
@@ -61,17 +60,13 @@ const HeroArea = () => {
     "2027-01-19",
     "2027-01-21",
     "2027-01-22",
-
   ];
 
-
   const unavailableDates = [
-
     "2026-12-06",
     "2026-12-13",
     "2026-12-20",
     "2026-12-27",
-
 
     "2027-01-01",
     "2027-01-02",
@@ -81,7 +76,6 @@ const HeroArea = () => {
     "2027-01-11",
     "2027-01-12",
     "2027-01-13",
-
   ];
 
   const handleDateChange = (date) => {
@@ -140,7 +134,7 @@ const HeroArea = () => {
     if (!selectedDate || !selectedTime) return;
 
     const whatsappNumber = "919789655455";
- 
+
     const whatsappMessage = `
 
 
@@ -307,7 +301,7 @@ const HeroArea = () => {
                                     </div>
                                 </div>
                             </div> */}
-                            
+
                   <ul className="shape-group">
                     <li
                       className="shape-1"
