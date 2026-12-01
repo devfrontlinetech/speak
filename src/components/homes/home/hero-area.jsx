@@ -308,6 +308,7 @@ const HeroArea = () => {
                                     </div>
                                 </div>
                             </div> */}
+                            
                   <ul className="shape-group">
                     <li
                       className="shape-1"
