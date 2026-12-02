@@ -19,6 +19,7 @@ const HeroArea = () => {
   const [warningMessage, setWarningMessage] = useState("");
 
   const availableDates = [
+    
     "2026-12-03",
     "2026-12-05",
     "2026-12-08",
@@ -67,9 +68,7 @@ const HeroArea = () => {
     "2026-12-13",
     "2026-12-20",
     "2026-12-27",
-
-    "2027-01-01",
-    "2027-01-02",
+    
     "2027-01-03",
     "2027-01-09",
     "2027-01-10",
